@@ -12,3 +12,6 @@ This repository is created to practise git and github with secondary useraccount
 -Git Push 
 -Understanding Working flow of Git and github
 
+## Learning Workflow
+
+Practising Git locally and synchronizing changes with GitHub.
